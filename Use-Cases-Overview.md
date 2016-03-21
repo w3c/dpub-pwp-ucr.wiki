@@ -10,7 +10,7 @@
 - Metadata
   - [ ] UC about discovery (based on ["Discovery of Accessible eBooks"](https://www.w3.org/dpub/IG/wiki/Metadata_pub_level#accessibility_1)) (@Romain Deltour to broaden examples so not exclusively about a11y)
 - Content & Markup
-  - [ ] UC about inter-publication linking (@Leonard Rosenthal and Locators TF)
+  - [ ] UC about inter-publication linking (@Leonard Rosenthol and Locators TF)
   - [ ] UC about external resource (based on ["Items with Shared Resources"](https://www.w3.org/dpub/IG/wiki/Items_with_Shared_Resources)) (@Leonard Rosenthal and Locators TF)
   - [ ] UC about PWP being used as a dictionary (based on ["User-added dictionary"](https://www.w3.org/dpub/IG/wiki/User_added_dictionary))
   - question: do we need a UC about polyfilling the browser rendering?
