@@ -21,12 +21,12 @@
   - [ ] UC about personalization (based on ["User Font Family Adjustments"](https://www.w3.org/dpub/IG/wiki/UserFontFamilyAdjustments))
 - Internationalization
   - question: are multiple-renditions in scope? (@Markus to find original use cases for multiple renditions from IDPF)
-- Social Reading and Annotations
+- Social Reading and Annotations (refer to Web Anno UCs (https://www.w3.org/annotation/wiki/Use_Cases)
   - [ ] UC with URLs to publications or fragment therein
   - [ ] UC with portability of the annotations with the PWP
   - [ ] UC of PWP made of annotations
 - Packaging and Distribution
-  - Question: what reqs do we want here?We need to discuss this.
+  - Question: what reqs do we want here? We need to discuss this.
     - streamability
     - updateability
     - package in package
