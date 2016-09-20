@@ -20,8 +20,8 @@ There are a number of issues that must be worked out, coming up from the discuss
 
 * Online/offline access: the hows and the where
 * What data should be provided (not necessarily a "must") as part of a Web Publication. Things that did come up:
-  * list of the constituent resources, possibly as a hint, that may be necessary for larger publications
-  * table of content, or (in EPUB jargon) rendition information. Note that the same WP may have several renditions, i.e., several possible reading orders, depending on content and user's choice; some may involve sound for "audio books" or text synchronized with other content.
+  * List of the constituent resources, possibly as a hint, that may be necessary for larger publications
+  * Table of contents. Note that the same WP may have several renditions, i.e., several possible reading orders, depending on content and user's choice; some may involve sound for "audio books" or text synchronized with other content.
 * Additional metadata should be made available (author, publication dates, etc)
 * What exactly would a server return when a WP reference is dereferenced
 * Relationships to the web manifest spec, to other similar issues that are looked elsewhere (eg, games)
